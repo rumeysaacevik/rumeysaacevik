@@ -47,7 +47,7 @@ I am eager to learn, detail-oriented, and motivated to improve myself by buildin
 - Data Preprocessing & Feature Engineering
 - Basic Machine Learning Concepts
 - Model Training & Evaluation
-- Streamlit (AI-based Applications)
+- Streamlit (AI-based Applications) 
 
 
 
