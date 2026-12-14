@@ -22,10 +22,9 @@
 
 ##  About Me
 
-I am a Software Engineering student with a strong interest in artificial intelligence and software development.  
-I am currently working on my graduation project focused on **Convolutional Neural Networks (CNN)**.
-
-I have experience in **Python-based projects**, **natural language processing**, **database-driven applications**, and **web development** through academic studies, internships, and competitions.  
+I am a Software Engineering student with a strong interest in artificial intelligence and software development.
+I am currently working on my graduation project focused on Multimodal Deep Learning and Visual Question Answering (VQA).
+I have experience in Python-based projects, natural language processing, database-driven applications, and web development through academic studies, internships, and competitions.
 I am eager to learn, detail-oriented, and motivated to improve myself by building practical and meaningful software solutions.
 
 ---
@@ -42,7 +41,7 @@ I am eager to learn, detail-oriented, and motivated to improve myself by buildin
 - HTML • CSS • Bootstrap
 
 ###  Artificial Intelligence & Data Science
-- Convolutional Neural Networks (CNN)
+- Multimodal Deep Learning & Visual Question Answering (VQA)
 - Natural Language Processing (NLP)
 - Python for AI & Data Processing
 - Data Preprocessing & Feature Engineering
